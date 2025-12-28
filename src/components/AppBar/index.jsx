@@ -15,11 +15,11 @@ import TextField from '@mui/material/TextField';
 import NotificationsNoneIcon from '@mui/icons-material/NotificationsNone';
 import HelpOutlineIcon from '@mui/icons-material/HelpOutline';
 import Tooltip from '@mui/material/Tooltip';
+import LibraryAddIcon from '@mui/icons-material/LibraryAdd';
 
 function AppBar(props) {
     return (
         <Box
-            px={2}
             sx={{
                 width: '100%',
                 height: (theme) => theme.trello.appBarHeight,
@@ -27,6 +27,7 @@ function AppBar(props) {
                 alignItems: 'center',
                 justifyContent: 'space-between',
                 gap: 2,
+                paddingX: 2,
                 overflowX: 'auto',
             }}
         >
@@ -43,7 +44,9 @@ function AppBar(props) {
                     <Recent />
                     <Starred />
                     <Templates />
-                    <Button variant="outlined">Create</Button>
+                    <Button variant="outlined" startIcon={<LibraryAddIcon />}>
+                        Create
+                    </Button>
                 </Box>
             </Box>
             <Box sx={{ display: 'flex', alignItems: 'center', gap: 2 }}>

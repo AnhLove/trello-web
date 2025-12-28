@@ -32,7 +32,7 @@ function Profiles(props) {
                     aria-expanded={open ? 'true' : undefined}
                 >
                     <Avatar
-                        sx={{ width: 30, height: 30 }}
+                        sx={{ width: 34, height: 34 }}
                         alt="AnhLove"
                         src="https://avatars.githubusercontent.com/u/170194756?s=400&u=cab0677dcfb0eb6b657c0f35fa92bbd86f13abfe&v=4"
                     />
